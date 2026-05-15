@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#2563eb" />
+  <title>小学生 英単語600</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app" id="app">
+    <header class="app-header">
+      <div>
+        <h1>小学生<br>英単語600</h1>
+        <p>100語ずつ選んで4択トレーニング</p>
+      </div>
+      <div class="header-badge">4択</div>
+    </header>
+
+    <main class="main">
+      <section id="screen-home" class="screen active">
+        <div class="home-hero card">
+          <p class="label">今日の学習</p>
+          <h2>範囲を選んで始める</h2>
+          <p>1〜100語、101〜200語のように100語ずつ選び、問題数と出し方を決めてから集中画面に進みます。</p>
+          <button id="home-setup-btn" class="main-btn wide">学習設定へ進む</button>
+          <button id="home-review-wrong-btn" class="sub-btn wide">間違えた単語だけ復習</button>
+        </div>
+
+        <div class="card stats-card">
+          <div class="stat"><b id="home-loaded-count">0</b><span>登録</span></div>
+          <div class="stat"><b id="home-today-count">0</b><span>今日</span></div>
+          <div class="stat"><b id="home-correct-count">0</b><span>正解</span></div>
+          <div class="stat"><b id="home-accuracy">0%</b><span>正答率</span></div>
+        </div>
+
+        <div class="card recommendation-card">
+          <p class="label">今日のおすすめ</p>
+          <div id="today-recommendations" class="recommendation-list"></div>
+        </div>
+
+        <div class="card">
+          <p class="label">範囲別トレーニング</p>
+          <div id="home-range-cards" class="level-cards"></div>
+        </div>
+      </section>
+
+      <section id="screen-setup" class="screen">
+        <div class="card setup-title-card">
+          <p class="label">学習設定</p>
+          <h2 id="setup-level-title">小学生英単語600</h2>
+          <p id="setup-level-desc">範囲・問題数・出し方を選んでください。</p>
+        </div>
+
+        <div class="card">
+          <p class="label">範囲選択</p>
+          <div id="range-buttons" class="range-grid"></div>
+        </div>
+
+        <div class="card">
+          <p class="label">問題数</p>
+          <div class="session-size-grid">
+            <button class="size-btn active" data-size="10">10問</button>
+            <button class="size-btn" data-size="50">50問</button>
+            <button class="size-btn" data-size="100">100問</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <p class="label">出し方</p>
+          <div class="mode-grid two-mode-grid">
+            <button class="mode-btn active" data-mode="asc">昇順</button>
+            <button class="mode-btn" data-mode="random">ランダム</button>
+          </div>
+        </div>
+
+        <button id="start-quiz-btn" class="main-btn wide start-quiz-btn">この設定で始める</button>
+      </section>
+
+      <section id="screen-quiz" class="screen focus-screen">
+        <div class="focus-top">
+          <button id="quit-quiz-btn" class="quit-btn">設定へ</button>
+          <span id="session-progress" class="progress-text"></span>
+        </div>
+
+        <div class="focus-question">
+          <p class="question-label">この英単語の意味は？</p>
+          <h2 id="word" class="word">loading...</h2>
+          <div id="part-of-speech" class="pos-badge">品詞：---</div>
+          <div id="rank" class="rank focus-rank">No.---</div>
+        </div>
+
+        <div id="choices" class="choices focus-choices"></div>
+        <div id="result" class="result"></div>
+
+        <div class="action-grid focus-actions">
+          <button id="skip-btn" class="sub-btn">わからない</button>
+          <button id="next-btn" class="main-btn">次へ</button>
+        </div>
+      </section>
+
+      <section id="screen-result" class="screen">
+        <div class="card result-card">
+          <p id="session-result-label" class="label">チャレンジ結果</p>
+          <h2 id="session-score">0/10</h2>
+          <p id="session-message">おつかれさま！</p>
+          <div class="review-heading">解いた問題の振り返り</div>
+          <div id="session-wrongs" class="word-list review-list"></div>
+          <button id="retry-session-btn" class="main-btn wide">もう一回やる</button>
+          <button id="back-setup-btn" class="sub-btn wide">設定へ戻る</button>
+          <button id="back-home-btn" class="sub-btn wide">ホームへ戻る</button>
+        </div>
+      </section>
+
+      <section id="screen-words" class="screen">
+        <div class="card">
+          <p class="label">単語索引</p>
+          <div id="word-index-tabs" class="index-tabs">
+            <button class="index-tab active" data-index="english">英語で選ぶ</button>
+            <button class="index-tab" data-index="japanese">日本語で選ぶ</button>
+            <button class="index-tab" data-index="category">カテゴリで選ぶ</button>
+          </div>
+          <div id="category-filter" class="category-filter"></div>
+          <div id="word-list" class="word-list"></div>
+        </div>
+      </section>
+
+      <section id="screen-record" class="screen">
+        <div class="card">
+          <p class="label">学習記録</p>
+          <div class="record-box"><p>解いた問題数</p><b id="record-total">0</b></div>
+          <div class="record-box"><p>正解数</p><b id="record-correct">0</b></div>
+          <div class="record-box"><p>正答率</p><b id="record-accuracy">0%</b></div>
+          <div class="record-box"><p>間違えた単語数</p><b id="record-wrong">0</b></div>
+          <div class="record-box"><p>学習した日数</p><b id="record-days">0</b></div>
+          <div class="record-detail-box">
+            <p class="record-detail-title">苦手カテゴリ</p>
+            <div id="record-weak-categories" class="record-detail-list">まだ記録がありません。</div>
+          </div>
+          <div class="record-detail-box">
+            <p class="record-detail-title">よく間違える単語</p>
+            <div id="record-weak-words" class="record-detail-list">まだ記録がありません。</div>
+          </div>
+          <button id="reset-btn" class="danger-btn">記録をリセット</button>
+        </div>
+      </section>
+    </main>
+
+    <nav class="bottom-nav">
+      <button class="nav-btn active" data-screen="home">ホーム</button>
+      <button class="nav-btn" data-screen="setup">問題</button>
+      <button class="nav-btn" data-screen="words">単語</button>
+      <button class="nav-btn" data-screen="record">記録</button>
+    </nav>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

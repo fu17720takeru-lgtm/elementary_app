@@ -1,0 +1,12 @@
+{
+  "name": "小学生 英単語600",
+  "short_name": "英単語600",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#2563eb",
+  "description": "小学生向け英単語600語を100語ずつ学べる4択アプリ。苦手復習と学習記録に対応",
+  "orientation": "portrait-primary",
+  "icons": []
+}

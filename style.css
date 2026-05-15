@@ -1,0 +1,494 @@
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:#dbeafe;color:#111827}button{font-family:inherit}.app{width:100%;max-width:430px;min-height:100vh;margin:0 auto;background:#f8fafc;position:relative}.app-header{background:linear-gradient(135deg,#2563eb,#60a5fa);color:#fff;padding:20px 16px 18px;border-bottom-left-radius:28px;border-bottom-right-radius:28px;display:flex;justify-content:space-between;align-items:center;box-shadow:0 10px 24px rgba(37,99,235,.25)}.app-header h1{margin:0;font-size:23px;line-height:1.2}.app-header p{margin:8px 0 0;font-size:13px;opacity:.95}.header-badge{background:rgba(255,255,255,.22);border:1px solid rgba(255,255,255,.4);padding:10px 12px;border-radius:999px;font-size:13px;font-weight:900}.main{padding:14px;padding-bottom:96px}.screen{display:none}.screen.active{display:block}.card{background:#fff;border-radius:22px;padding:16px;margin-bottom:14px;box-shadow:0 10px 28px rgba(15,23,42,.08)}.home-hero h2{margin:0 0 8px;font-size:26px}.home-hero p{margin:0 0 14px;line-height:1.7;color:#475569;font-weight:700}.label{margin:0 0 10px;font-size:13px;font-weight:900;color:#64748b}.wide{width:100%;margin-top:8px}.mode-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.mode-btn{border:0;border-radius:16px;background:#eef2ff;color:#1e40af;padding:14px 12px;font-size:15px;font-weight:900;text-align:left;cursor:pointer}.mode-btn.active{background:#2563eb;color:#fff}.range-scroll{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px}.range-btn,.level-pill{min-width:92px;border:0;border-radius:16px;background:#f1f5f9;color:#334155;padding:13px 10px;font-size:14px;font-weight:900;white-space:nowrap;cursor:pointer}.range-btn.active,.level-pill.active{background:#dbeafe;color:#1d4ed8;border:2px solid #2563eb;padding:11px 8px}.level-cards{display:grid;gap:10px}.level-card{border:0;border-radius:18px;background:#f8fafc;padding:14px;text-align:left;cursor:pointer}.level-card b{display:block;font-size:16px;margin-bottom:5px}.level-card span{display:block;color:#64748b;font-size:12px;font-weight:800;line-height:1.5}.stats-card{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.stat{background:#f8fafc;border-radius:16px;padding:10px 4px;text-align:center}.stat b{display:block;font-size:18px;margin-bottom:4px}.stat span{font-size:10px;color:#64748b;font-weight:900}.rank-row{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}.rank{background:#dbeafe;color:#1d4ed8;padding:7px 10px;border-radius:999px;font-size:13px;font-weight:900}.level{color:#64748b;font-size:12px;font-weight:900}.progress-text{font-size:13px;font-weight:900;color:#2563eb;margin:8px 0}.question-label{font-size:13px;color:#64748b;font-weight:900;margin:8px 0}.word{font-size:42px;line-height:1.1;margin:8px 0 10px;font-weight:950;word-break:break-word}.example{background:#f8fafc;border-radius:16px;padding:12px;color:#475569;font-size:14px;line-height:1.6;margin:12px 0}.source{color:#94a3b8;font-size:12px;font-weight:800;margin:0 0 14px}.choices{display:grid;gap:10px}.choice-btn{width:100%;min-height:58px;border:0;border-radius:16px;background:#eef2ff;color:#1e3a8a;padding:14px;font-size:16px;font-weight:900;text-align:left;display:flex;align-items:center;gap:10px;cursor:pointer}.choice-btn:disabled{opacity:1}.choice-label{width:30px;height:30px;background:rgba(255,255,255,.8);border-radius:50%;display:inline-flex;justify-content:center;align-items:center;flex-shrink:0;font-size:13px}.choice-btn.correct{background:#dcfce7;color:#166534}.choice-btn.wrong{background:#fee2e2;color:#991b1b}.result{display:none;margin-top:12px;padding:12px;border-radius:16px;background:#f8fafc;font-size:14px;line-height:1.6;font-weight:900}.result.show{display:block}.action-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}.main-btn,.sub-btn,.danger-btn{border:0;border-radius:16px;padding:14px 12px;font-size:15px;font-weight:900;cursor:pointer}.main-btn{background:#2563eb;color:#fff}.sub-btn{background:#e2e8f0;color:#334155}.danger-btn{width:100%;background:#fee2e2;color:#991b1b;margin-top:14px}.bottom-nav{position:fixed;left:50%;bottom:0;transform:translateX(-50%);width:100%;max-width:430px;background:rgba(255,255,255,.94);backdrop-filter:blur(14px);border-top:1px solid #e2e8f0;display:grid;grid-template-columns:repeat(4,1fr);gap:6px;padding:8px 10px calc(8px + env(safe-area-inset-bottom))}.nav-btn{border:0;background:transparent;color:#64748b;border-radius:14px;padding:10px 4px;font-size:12px;font-weight:900;cursor:pointer}.nav-btn.active{background:#dbeafe;color:#1d4ed8}.word-list{display:grid;gap:8px;margin-top:12px}.word-row{display:grid;grid-template-columns:64px 1fr;gap:10px;background:#f8fafc;border-radius:16px;padding:11px;align-items:center}.word-rank{color:#2563eb;font-size:13px;font-weight:950}.word-main b{display:block;font-size:16px}.word-main span{display:block;margin-top:3px;color:#64748b;font-size:12px;line-height:1.5}.record-box{background:#f8fafc;border-radius:16px;padding:14px;margin-bottom:10px}.record-box p{margin:0 0 4px;font-size:13px;font-weight:900;color:#64748b}.record-box b{font-size:26px}.result-card{text-align:center}.result-card h2{font-size:44px;margin:8px 0}.result-card p{font-weight:900;color:#475569}@media(min-width:431px){body{background:#bfdbfe}.app{box-shadow:0 0 40px rgba(15,23,42,.12)}}
+
+/* 範囲選択だけを2列に整える。レベル選択・単語フィルターは横スクロールのまま。 */
+.range-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.range-grid .range-btn {
+  min-width: 0;
+  width: 100%;
+  text-align: center;
+  white-space: normal;
+}
+
+.range-btn.all-range {
+  grid-column: 1 / -1;
+  background: #eff6ff;
+  color: #1d4ed8;
+}
+
+.range-grid .range-btn.active {
+  background: #2563eb;
+  color: white;
+  border: 0;
+  padding: 13px 10px;
+  box-shadow: 0 8px 18px rgba(37, 99, 235, 0.22);
+}
+
+/* 正解後の補足。既存デザインを崩さないように result 内だけで控えめに表示。 */
+.mini-explain {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid #e2e8f0;
+  font-weight: 800;
+  color: #475569;
+}
+.mini-explain strong {
+  color: #1e40af;
+}
+
+/* 問題数ボタン */
+.session-size-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.size-btn {
+  border: 0;
+  border-radius: 16px;
+  background: #f1f5f9;
+  color: #334155;
+  padding: 14px 12px;
+  font-size: 15px;
+  font-weight: 900;
+  cursor: pointer;
+}
+
+.size-btn.active {
+  background: #2563eb;
+  color: #fff;
+  box-shadow: 0 8px 18px rgba(37, 99, 235, 0.22);
+}
+
+/* 学習設定画面 */
+.setup-title-card h2 {
+  margin: 0 0 8px;
+  font-size: 26px;
+}
+.setup-title-card p:last-child {
+  margin: 0;
+  color: #475569;
+  font-weight: 800;
+  line-height: 1.6;
+}
+.start-quiz-btn {
+  position: sticky;
+  bottom: calc(74px + env(safe-area-inset-bottom));
+  box-shadow: 0 12px 26px rgba(37, 99, 235, 0.28);
+}
+.session-size-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.mode-grid:has(.mode-btn:nth-child(3)) {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.mode-grid .mode-btn {
+  text-align: center;
+}
+
+/* 問題集中画面：上に英単語、下に選択肢だけを大きく表示 */
+.app.quiz-active {
+  background: #f8fafc;
+  min-height: 100vh;
+}
+.app.quiz-active .app-header,
+.app.quiz-active .bottom-nav {
+  display: none;
+}
+.app.quiz-active .main {
+  padding: 12px 14px calc(18px + env(safe-area-inset-bottom));
+  min-height: 100vh;
+}
+.focus-screen.active {
+  min-height: calc(100vh - 24px);
+  display: flex;
+  flex-direction: column;
+}
+.focus-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 42px;
+}
+.quit-btn {
+  border: 0;
+  border-radius: 999px;
+  background: #e2e8f0;
+  color: #334155;
+  padding: 10px 13px;
+  font-size: 13px;
+  font-weight: 900;
+}
+.focus-top .progress-text {
+  margin: 0;
+  background: #dbeafe;
+  color: #1d4ed8;
+  padding: 9px 12px;
+  border-radius: 999px;
+}
+.focus-question {
+  flex: 1;
+  min-height: 220px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+.focus-question .question-label {
+  margin-bottom: 12px;
+}
+.focus-question .word {
+  font-size: clamp(48px, 15vw, 78px);
+  margin: 0 0 18px;
+  line-height: 1.05;
+}
+.focus-rank {
+  display: inline-block;
+}
+.focus-choices {
+  gap: 12px;
+}
+.focus-choices .choice-btn {
+  min-height: 64px;
+  font-size: 17px;
+  border-radius: 18px;
+}
+.focus-actions {
+  margin-top: 14px;
+}
+.empty-message {
+  text-align: center;
+  color: #64748b;
+  font-weight: 900;
+}
+
+
+/* ===== 小学生英単語600向け追加修正 ===== */
+.mode-grid.two-mode-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.index-tabs {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.index-tab {
+  border: 0;
+  border-radius: 14px;
+  background: #f1f5f9;
+  color: #334155;
+  padding: 12px 8px;
+  font-size: 12px;
+  font-weight: 900;
+  cursor: pointer;
+}
+
+.index-tab.active {
+  background: #2563eb;
+  color: #fff;
+  box-shadow: 0 8px 18px rgba(37, 99, 235, 0.22);
+}
+
+.category-filter {
+  display: none;
+}
+
+.category-filter.show {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding: 2px 0 8px;
+  margin-bottom: 8px;
+}
+
+.category-chip {
+  flex: 0 0 auto;
+  border: 0;
+  border-radius: 999px;
+  background: #f1f5f9;
+  color: #334155;
+  padding: 10px 12px;
+  font-size: 12px;
+  font-weight: 900;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.category-chip.active {
+  background: #dbeafe;
+  color: #1d4ed8;
+  border: 2px solid #2563eb;
+  padding: 8px 10px;
+}
+
+/* 問題画面はスマホで縦スクロールしにくい高さに圧縮 */
+.app.quiz-active,
+.app.quiz-active body {
+  overflow: hidden;
+}
+
+.app.quiz-active .main {
+  height: 100dvh;
+  overflow: hidden;
+  padding: max(8px, env(safe-area-inset-top)) 12px max(10px, env(safe-area-inset-bottom));
+}
+
+.focus-screen.active {
+  height: calc(100dvh - max(18px, env(safe-area-inset-top)) - max(14px, env(safe-area-inset-bottom)));
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.focus-top {
+  min-height: 36px;
+  flex: 0 0 auto;
+}
+
+.quit-btn,
+.focus-top .progress-text {
+  padding: 8px 11px;
+  font-size: 12px;
+}
+
+.focus-question {
+  flex: 1 1 auto;
+  min-height: 112px;
+  padding: 4px 0;
+}
+
+.focus-question .question-label {
+  margin: 0 0 8px;
+  font-size: 12px;
+}
+
+.focus-question .word {
+  width: 100%;
+  max-width: 100%;
+  white-space: nowrap;
+  overflow: visible;
+  word-break: normal;
+  overflow-wrap: normal;
+  font-size: clamp(34px, 13vw, 64px);
+  line-height: 1;
+  margin: 0 0 10px;
+}
+
+.focus-rank {
+  font-size: 12px;
+  padding: 6px 9px;
+}
+
+.focus-choices {
+  flex: 0 0 auto;
+  gap: 8px;
+}
+
+.focus-choices .choice-btn {
+  min-height: 50px;
+  padding: 10px 12px;
+  font-size: 15px;
+  border-radius: 16px;
+}
+
+.choice-label {
+  width: 27px;
+  height: 27px;
+}
+
+.result.show {
+  flex: 0 0 auto;
+  max-height: 90px;
+  overflow-y: auto;
+  margin-top: 8px;
+  padding: 9px 10px;
+  font-size: 13px;
+  line-height: 1.35;
+}
+
+.mini-explain {
+  margin-top: 6px;
+  padding-top: 6px;
+}
+
+.focus-actions {
+  flex: 0 0 auto;
+  margin-top: 8px;
+  gap: 8px;
+}
+
+.focus-actions .main-btn,
+.focus-actions .sub-btn {
+  padding: 12px 10px;
+}
+
+@media (max-height: 690px) {
+  .focus-question {
+    min-height: 90px;
+  }
+  .focus-question .word {
+    font-size: clamp(30px, 11vw, 54px);
+  }
+  .focus-choices .choice-btn {
+    min-height: 44px;
+    padding: 8px 10px;
+    font-size: 14px;
+  }
+  .result.show {
+    max-height: 72px;
+    font-size: 12px;
+  }
+}
+
+/* ===== 品詞表示・結果振り返り ===== */
+.pos-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: #f1f5f9;
+  color: #475569;
+  border-radius: 999px;
+  padding: 6px 10px;
+  margin: 0 0 8px;
+  font-size: 12px;
+  font-weight: 900;
+}
+
+.review-heading {
+  margin: 14px 0 8px;
+  text-align: left;
+  color: #334155;
+  font-size: 14px;
+  font-weight: 950;
+}
+
+.review-list {
+  text-align: left;
+}
+
+.review-row {
+  grid-template-columns: 42px 1fr;
+}
+
+.review-mark {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  font-weight: 950;
+}
+
+.review-mark.correct {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.review-mark.wrong {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.review-row .word-main span + span {
+  margin-top: 2px;
+  color: #94a3b8;
+  font-size: 11px;
+}
+
+/* ===== 1〜4機能追加：おすすめ・復習・記録強化 ===== */
+.recommendation-card {
+  padding-bottom: 12px;
+}
+
+.recommendation-list {
+  display: grid;
+  gap: 8px;
+}
+
+.recommendation-item {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 10px;
+  align-items: center;
+  background: #f8fafc;
+  border-radius: 16px;
+  padding: 11px;
+}
+
+.recommendation-item b {
+  display: block;
+  color: #111827;
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+
+.recommendation-item span {
+  display: block;
+  color: #64748b;
+  font-size: 11px;
+  font-weight: 800;
+  line-height: 1.45;
+}
+
+.mini-btn {
+  border: 0;
+  border-radius: 999px;
+  background: #2563eb;
+  color: #fff;
+  padding: 9px 11px;
+  font-size: 12px;
+  font-weight: 900;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.record-detail-box {
+  background: #f8fafc;
+  border-radius: 16px;
+  padding: 14px;
+  margin-bottom: 10px;
+}
+
+.record-detail-title {
+  margin: 0 0 8px;
+  font-size: 13px;
+  font-weight: 950;
+  color: #64748b;
+}
+
+.record-detail-list {
+  display: grid;
+  gap: 8px;
+  color: #64748b;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.record-chip {
+  display: grid;
+  gap: 2px;
+  background: #fff;
+  border-radius: 14px;
+  padding: 10px;
+}
+
+.record-chip b {
+  color: #1e40af;
+  font-size: 13px;
+}
+
+.record-chip span {
+  color: #64748b;
+  font-size: 12px;
+}
